@@ -112,7 +112,7 @@ class TemporaryDirectory {
     for (int attempt = 0; attempt < 128; ++attempt) {
       llvm::SmallString<64> name;
       llvm::sys::fs::createUniquePath(".epp-build-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%", name, false);
-      auto candidate = parent / std::filesystem::u8path(name.begin(), name.end()).filename();
+      auto candidate = parent / std::filesystem::path(std::u8string(name.begin(), name.end())).filename();
       const auto error = llvm::sys::fs::create_directory(
         Utf8Path(candidate), false, llvm::sys::fs::owner_all
       );
