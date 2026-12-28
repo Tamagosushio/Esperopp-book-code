@@ -1,0 +1,3 @@
+entjera ĉefi() {
+  liveru 1 / 0;
+}

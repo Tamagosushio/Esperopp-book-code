@@ -1,0 +1,19 @@
+entjera ĉefi() {
+  eligu("Teksto: ");
+  ĉena teksto = legu();
+  entjera longo = longu(teksto);
+
+  eligu("Longo: ");
+  eligu(longo);
+  eligu("\n");
+
+  entjera indekso = 0;
+  dum (indekso < longo) {
+    eligu(indekso);
+    eligu(": ");
+    eligu(literu(teksto, indekso));
+    eligu("\n");
+    indekso = indekso + 1;
+  }
+  liveru 0;
+}

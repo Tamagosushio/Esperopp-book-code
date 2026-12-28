@@ -1,0 +1,8 @@
+entjera ĉefi() {
+  eligu("Nomo: ");
+  ĉena nomo = legu();
+  eligu("Saluton, ");
+  eligu(nomo);
+  eligu("!\n");
+  liveru 0;
+}

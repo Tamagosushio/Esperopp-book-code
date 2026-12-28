@@ -1,0 +1,9 @@
+entjera ĉefi() {
+  eligu(bendpaŝu(7, vera));
+  eligu(", ");
+  eligu(bendpaŝu(8, malvera));
+  eligu(", ");
+  eligu(bendpaŝu(0, vera));
+  eligu("\n");
+  liveru 0;
+}

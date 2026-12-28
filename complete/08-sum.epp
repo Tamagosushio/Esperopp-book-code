@@ -1,0 +1,21 @@
+entjera ĉefi() {
+  entjera nombro = 1;
+  entjera signo = 0;
+  dum (nombro <= 5) {
+    signo = bendpaŝu(nombro, vera);
+    nombro = nombro + 1;
+  }
+  eligu(sumon_kalkulu(5, signo));
+  eligu("\n");
+  liveru 0;
+}
+
+entjera sumon_kalkuli(entjera resto, entjera signo) {
+  entjera sumo = 0;
+  dum (resto > 0) {
+    signo = bendpaŝu(signo, malvera);
+    sumo = sumo + signo;
+    resto = resto - 1;
+  }
+  liveru sumo;
+}
